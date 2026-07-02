@@ -1,671 +1,671 @@
-# LECTURE 3 - LISTS AND TUPLES
+# # LECTURE 3 - LISTS AND TUPLES
 
 
-# Lists
+# # Lists
 
-# Lists are used to store multiple values in a single variable.
+# # Lists are used to store multiple values in a single variable.
 
-marks = [95, 88, 76, 91, 85]
+# marks = [95, 88, 76, 91, 85]
 
-print(marks)
+# print(marks)
 
-print(marks[0])
+# print(marks[0])
 
-print(marks[2])
+# print(marks[2])
 
 
-# Practice Question 1
+# # Practice Question 1
 
-fruits = ["Apple", "Banana", "Mango"]
+# fruits = ["Apple", "Banana", "Mango"]
 
-print(fruits)
+# print(fruits)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-numbers = [10, 20, 30, 40, 50]
+# numbers = [10, 20, 30, 40, 50]
 
-print(len(numbers))
+# print(len(numbers))
 
 
 
-# List Indexing
+# # List Indexing
 
-# Indexing is used to access elements using their position.
+# # Indexing is used to access elements using their position.
 
-students = ["Ankit", "Rahul", "Rohit", "Aman"]
+# students = ["Ankit", "Rahul", "Rohit", "Aman"]
 
-print(students[0])
+# print(students[0])
 
-print(students[3])
+# print(students[3])
 
 
-# Practice Question 1
+# # Practice Question 1
 
-cities = ["Dharan", "Kathmandu", "Pokhara"]
+# cities = ["Dharan", "Kathmandu", "Pokhara"]
 
-print(cities[1])
+# print(cities[1])
 
 
-# Practice Question 2
+# # Practice Question 2
 
-subjects = ["Python", "Java", "C++"]
+# subjects = ["Python", "Java", "C++"]
 
-print(subjects[2])
+# print(subjects[2])
 
 
 
-# List Slicing
+# # List Slicing
 
-# Slicing is used to access a part of a list.
+# # Slicing is used to access a part of a list.
 
-numbers = [10, 20, 30, 40, 50, 60]
+# numbers = [10, 20, 30, 40, 50, 60]
 
-print(numbers[1:4])
+# print(numbers[1:4])
 
-print(numbers[:3])
+# print(numbers[:3])
 
-print(numbers[3:])
+# print(numbers[3:])
 
 
-# Practice Question 1
+# # Practice Question 1
 
-marks = [90, 80, 70, 60, 50]
+# marks = [90, 80, 70, 60, 50]
 
-print(marks[1:4])
+# print(marks[1:4])
 
 
-# Practice Question 2
+# # Practice Question 2
 
-values = [1, 2, 3, 4, 5, 6]
+# values = [1, 2, 3, 4, 5, 6]
 
-print(values[2:5])
+# print(values[2:5])
 
 
 
-# List Methods
+# # List Methods
 
-# List methods are built-in functions used to modify lists.
+# # List methods are built-in functions used to modify lists.
 
-numbers = [5, 2, 8, 1]
+# numbers = [5, 2, 8, 1]
 
-numbers.append(10)
+# numbers.append(10)
 
-print(numbers)
+# print(numbers)
 
-numbers.sort()
+# numbers.sort()
 
-print(numbers)
+# print(numbers)
 
 
-numbers.reverse()
+# numbers.reverse()
 
-print(numbers)
+# print(numbers)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-fruits = ["Apple", "Banana"]
+# fruits = ["Apple", "Banana"]
 
-fruits.append("Mango")
+# fruits.append("Mango")
 
-print(fruits)
+# print(fruits)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-numbers = [40, 10, 20, 30]
+# numbers = [40, 10, 20, 30]
 
-numbers.sort()
+# numbers.sort()
 
-print(numbers)
+# print(numbers)
 
 
 
-# Insert Method
+# # Insert Method
 
-# insert() adds an element at a specific index.
+# # insert() adds an element at a specific index.
 
-numbers = [10, 20, 40]
+# numbers = [10, 20, 40]
 
-numbers.insert(2, 30)
+# numbers.insert(2, 30)
 
-print(numbers)
+# print(numbers)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-colors = ["Red", "Blue"]
+# colors = ["Red", "Blue"]
 
-colors.insert(1, "Green")
+# colors.insert(1, "Green")
 
-print(colors)
+# print(colors)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-cities = ["Dharan", "Pokhara"]
+# cities = ["Dharan", "Pokhara"]
 
-cities.insert(1, "Kathmandu")
+# cities.insert(1, "Kathmandu")
 
-print(cities)
+# print(cities)
 
 
 
-# Remove Method
+# # Remove Method
 
-# remove() removes the first occurrence of an element.
+# # remove() removes the first occurrence of an element.
 
-numbers = [10, 20, 30, 20]
+# numbers = [10, 20, 30, 20]
 
-numbers.remove(20)
+# numbers.remove(20)
 
-print(numbers)
+# print(numbers)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-fruits = ["Apple", "Banana", "Mango"]
+# fruits = ["Apple", "Banana", "Mango"]
 
-fruits.remove("Banana")
+# fruits.remove("Banana")
 
-print(fruits)
+# print(fruits)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-colors = ["Red", "Blue", "Green"]
+# colors = ["Red", "Blue", "Green"]
 
-colors.remove("Blue")
+# colors.remove("Blue")
 
-print(colors)
+# print(colors)
 
 
 
-# Pop Method
+# # Pop Method
 
-# pop() removes an element using its index.
+# # pop() removes an element using its index.
 
-numbers = [10, 20, 30, 40]
+# numbers = [10, 20, 30, 40]
 
-numbers.pop(2)
+# numbers.pop(2)
 
-print(numbers)
+# print(numbers)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-cities = ["Dharan", "Kathmandu", "Pokhara"]
+# cities = ["Dharan", "Kathmandu", "Pokhara"]
 
-cities.pop(1)
+# cities.pop(1)
 
-print(cities)
+# print(cities)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-marks = [90, 80, 70]
+# marks = [90, 80, 70]
 
-marks.pop(0)
+# marks.pop(0)
 
-print(marks)
+# print(marks)
 
 
 
-# Practice Question - Favorite Movies
+# # Practice Question - Favorite Movies
 
-movies = []
+# movies = []
 
-movies.append(input("Enter Movie 1: "))
-movies.append(input("Enter Movie 2: "))
-movies.append(input("Enter Movie 3: "))
+# movies.append(input("Enter Movie 1: "))
+# movies.append(input("Enter Movie 2: "))
+# movies.append(input("Enter Movie 3: "))
 
-print(movies)
+# print(movies)
 
 
 
-# Practice Question - Palindrome List
+# # Practice Question - Palindrome List
 
-data = [1, 2, 3, 2, 1]
+# data = [1, 2, 3, 2, 1]
 
-copy_data = data.copy()
+# copy_data = data.copy()
 
-copy_data.reverse()
+# copy_data.reverse()
 
-if data == copy_data:
-    print("Palindrome")
-else:
-    print("Not Palindrome")
+# if data == copy_data:
+#     print("Palindrome")
+# else:
+#     print("Not Palindrome")
 
 
 
-# Tuples
+# # Tuples
 
-# Tuples are immutable collections of values.
+# # Tuples are immutable collections of values.
 
-numbers = (10, 20, 30, 40)
+# numbers = (10, 20, 30, 40)
 
-print(numbers)
+# print(numbers)
 
-print(numbers[0])
+# print(numbers[0])
 
 
-# Practice Question 1
+# # Practice Question 1
 
-subjects = ("Python", "Java", "C++")
+# subjects = ("Python", "Java", "C++")
 
-print(subjects)
+# print(subjects)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-marks = (90, 80, 70)
+# marks = (90, 80, 70)
 
-print(marks[1])
+# print(marks[1])
 
 
 
-# Tuple Methods
+# # Tuple Methods
 
-# Tuple methods are used to perform operations on tuples.
+# # Tuple methods are used to perform operations on tuples.
 
-numbers = (1, 2, 3, 2, 2)
+# numbers = (1, 2, 3, 2, 2)
 
-print(numbers.count(2))
+# print(numbers.count(2))
 
-print(numbers.index(3))
+# print(numbers.index(3))
 
 
-# Practice Question 1
+# # Practice Question 1
 
-grades = ("A", "B", "A", "C", "A")
+# grades = ("A", "B", "A", "C", "A")
 
-print(grades.count("A"))
+# print(grades.count("A"))
 
 
-# Practice Question 2
+# # Practice Question 2
 
-data = (10, 20, 30, 40)
+# data = (10, 20, 30, 40)
 
-print(data.index(30))
+# print(data.index(30))
 
 
 
-# Practice Question - Count Grade A
+# # Practice Question - Count Grade A
 
-grades = ("C", "D", "A", "A", "B", "B", "A")
+# grades = ("C", "D", "A", "A", "B", "B", "A")
 
-print(grades.count("A"))
+# print(grades.count("A"))
 
 
 
-# Practice Question - Sort Grades
+# # Practice Question - Sort Grades
 
-grades = ["C", "D", "A", "A", "B", "B", "A"]
+# grades = ["C", "D", "A", "A", "B", "B", "A"]
 
-grades.sort()
+# grades.sort()
 
-print(grades)
+# print(grades)
 
 
 
-# LECTURE 4 - DICTIONARIES AND SETS
+# # LECTURE 4 - DICTIONARIES AND SETS
 
 
-# Dictionaries
+# # Dictionaries
 
-# Dictionaries store data in key-value pairs.
+# # Dictionaries store data in key-value pairs.
 
-student = {
-    "name": "Ankit",
-    "marks": 95,
-    "city": "Dharan"
-}
+# student = {
+#     "name": "Ankit",
+#     "marks": 95,
+#     "city": "Dharan"
+# }
 
-print(student)
+# print(student)
 
-print(student["name"])
+# print(student["name"])
 
 
-# Practice Question 1
+# # Practice Question 1
 
-car = {
-    "brand": "Toyota",
-    "model": "Corolla"
-}
+# car = {
+#     "brand": "Toyota",
+#     "model": "Corolla"
+# }
 
-print(car)
+# print(car)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-employee = {
-    "name": "Rahul",
-    "salary": 50000
-}
+# employee = {
+#     "name": "Rahul",
+#     "salary": 50000
+# }
 
-print(employee["salary"])
+# print(employee["salary"])
 
 
 
-# Nested Dictionaries
+# # Nested Dictionaries
 
-# A dictionary can contain another dictionary inside it.
+# # A dictionary can contain another dictionary inside it.
 
-student = {
-    "name": "Ankit",
-    "scores": {
-        "Math": 95,
-        "Science": 90
-    }
-}
+# student = {
+#     "name": "Ankit",
+#     "scores": {
+#         "Math": 95,
+#         "Science": 90
+#     }
+# }
 
-print(student["scores"]["Math"])
+# print(student["scores"]["Math"])
 
 
-# Practice Question 1
+# # Practice Question 1
 
-company = {
-    "employee": {
-        "name": "Rahul",
-        "salary": 50000
-    }
-}
+# company = {
+#     "employee": {
+#         "name": "Rahul",
+#         "salary": 50000
+#     }
+# }
 
-print(company["employee"]["name"])
+# print(company["employee"]["name"])
 
 
-# Practice Question 2
+# # Practice Question 2
 
-school = {
-    "student": {
-        "name": "Aman",
-        "grade": "A"
-    }
-}
+# school = {
+#     "student": {
+#         "name": "Aman",
+#         "grade": "A"
+#     }
+# }
 
-print(school["student"]["grade"])
+# print(school["student"]["grade"])
 
 
 
-# Dictionary Methods
+# # Dictionary Methods
 
-# Dictionary methods help access and update data.
+# # Dictionary methods help access and update data.
 
-student = {
-    "name": "Ankit",
-    "marks": 95
-}
+# student = {
+#     "name": "Ankit",
+#     "marks": 95
+# }
 
-print(student.keys())
+# print(student.keys())
 
-print(student.values())
+# print(student.values())
 
-print(student.items())
+# print(student.items())
 
 
-# Practice Question 1
+# # Practice Question 1
 
-data = {
-    "city": "Dharan",
-    "country": "Nepal"
-}
+# data = {
+#     "city": "Dharan",
+#     "country": "Nepal"
+# }
 
-print(data.keys())
+# print(data.keys())
 
 
-# Practice Question 2
+# # Practice Question 2
 
-info = {
-    "course": "Python",
-    "duration": 6
-}
+# info = {
+#     "course": "Python",
+#     "duration": 6
+# }
 
-print(info.values())
+# print(info.values())
 
 
 
-# get() Method
+# # get() Method
 
-# get() safely retrieves a value from a dictionary.
+# # get() safely retrieves a value from a dictionary.
 
-student = {
-    "name": "Ankit"
-}
+# student = {
+#     "name": "Ankit"
+# }
 
-print(student.get("name"))
+# print(student.get("name"))
 
-print(student.get("age"))
+# print(student.get("age"))
 
 
-# Practice Question 1
+# # Practice Question 1
 
-car = {
-    "brand": "Toyota"
-}
+# car = {
+#     "brand": "Toyota"
+# }
 
-print(car.get("brand"))
+# print(car.get("brand"))
 
 
-# Practice Question 2
+# # Practice Question 2
 
-employee = {
-    "name": "Rahul"
-}
+# employee = {
+#     "name": "Rahul"
+# }
 
-print(employee.get("salary"))
+# print(employee.get("salary"))
 
 
 
-# update() Method
+# # update() Method
 
-# update() adds or updates key-value pairs.
+# # update() adds or updates key-value pairs.
 
-student = {
-    "name": "Ankit"
-}
+# student = {
+#     "name": "Ankit"
+# }
 
-student.update({"marks": 95})
+# student.update({"marks": 95})
 
-print(student)
+# print(student)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-data = {
-    "city": "Dharan"
-}
+# data = {
+#     "city": "Dharan"
+# }
 
-data.update({"country": "Nepal"})
+# data.update({"country": "Nepal"})
 
-print(data)
+# print(data)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-info = {
-    "course": "Python"
-}
+# info = {
+#     "course": "Python"
+# }
 
-info.update({"duration": 6})
+# info.update({"duration": 6})
 
-print(info)
+# print(info)
 
 
 
-# Practice Question - Student Marks Dictionary
+# # Practice Question - Student Marks Dictionary
 
-marks = {}
+# marks = {}
 
-marks["Math"] = 90
-marks["Science"] = 85
-marks["English"] = 95
+# marks["Math"] = 90
+# marks["Science"] = 85
+# marks["English"] = 95
 
-print(marks)
+# print(marks)
 
 
 
-# Sets
+# # Sets
 
-# Sets store unique values and do not allow duplicates.
+# # Sets store unique values and do not allow duplicates.
 
-numbers = {1, 2, 3, 2, 1}
+# numbers = {1, 2, 3, 2, 1}
 
-print(numbers)
+# print(numbers)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-languages = {"Python", "Java", "Python"}
+# languages = {"Python", "Java", "Python"}
 
-print(languages)
+# print(languages)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-values = {10, 20, 30}
+# values = {10, 20, 30}
 
-print(values)
+# print(values)
 
 
 
-# Creating Empty Set
+# # Creating Empty Set
 
-# Empty sets are created using set().
+# # Empty sets are created using set().
 
-empty_set = set()
+# empty_set = set()
 
-print(type(empty_set))
+# print(type(empty_set))
 
 
-# Practice Question 1
+# # Practice Question 1
 
-data = set()
+# data = set()
 
-data.add(10)
+# data.add(10)
 
-print(data)
+# print(data)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-numbers = set()
+# numbers = set()
 
-numbers.add(100)
+# numbers.add(100)
 
-print(numbers)
+# print(numbers)
 
 
 
-# Set Methods
+# # Set Methods
 
-# Set methods are used to modify sets.
+# # Set methods are used to modify sets.
 
-numbers = {1, 2, 3}
+# numbers = {1, 2, 3}
 
-numbers.add(4)
+# numbers.add(4)
 
-print(numbers)
+# print(numbers)
 
-numbers.remove(2)
+# numbers.remove(2)
 
-print(numbers)
+# print(numbers)
 
 
-# Practice Question 1
+# # Practice Question 1
 
-colors = {"Red", "Blue"}
+# colors = {"Red", "Blue"}
 
-colors.add("Green")
+# colors.add("Green")
 
-print(colors)
+# print(colors)
 
 
-# Practice Question 2
+# # Practice Question 2
 
-subjects = {"Python", "Java", "C++"}
+# subjects = {"Python", "Java", "C++"}
 
-subjects.remove("Java")
+# subjects.remove("Java")
 
-print(subjects)
+# print(subjects)
 
 
 
-# Union Method
+# # Union Method
 
-# union() combines all unique values from sets.
+# # union() combines all unique values from sets.
 
-set1 = {1, 2, 3}
-set2 = {3, 4, 5}
+# set1 = {1, 2, 3}
+# set2 = {3, 4, 5}
 
-print(set1.union(set2))
+# print(set1.union(set2))
 
 
-# Practice Question 1
+# # Practice Question 1
 
-a = {"Python", "Java"}
-b = {"C++", "Java"}
+# a = {"Python", "Java"}
+# b = {"C++", "Java"}
 
-print(a.union(b))
+# print(a.union(b))
 
 
-# Practice Question 2
+# # Practice Question 2
 
-x = {10, 20}
-y = {20, 30}
+# x = {10, 20}
+# y = {20, 30}
 
-print(x.union(y))
+# print(x.union(y))
 
 
 
-# Intersection Method
+# # Intersection Method
 
-# intersection() returns common values from sets.
+# # intersection() returns common values from sets.
 
-set1 = {1, 2, 3}
-set2 = {2, 3, 4}
+# set1 = {1, 2, 3}
+# set2 = {2, 3, 4}
 
-print(set1.intersection(set2))
+# print(set1.intersection(set2))
 
 
-# Practice Question 1
+# # Practice Question 1
 
-a = {"Python", "Java"}
-b = {"Java", "C++"}
+# a = {"Python", "Java"}
+# b = {"Java", "C++"}
 
-print(a.intersection(b))
+# print(a.intersection(b))
 
 
-# Practice Question 2
+# # Practice Question 2
 
-x = {10, 20, 30}
-y = {20, 40}
+# x = {10, 20, 30}
+# y = {20, 40}
 
-print(x.intersection(y))
+# print(x.intersection(y))
 
 
 
-# Practice Question - Classroom Count
+# # Practice Question - Classroom Count
 
-subjects = {
-    "Python",
-    "Java",
-    "C++",
-    "Python",
-    "Java",
-    "C",
-    "JavaScript"
-}
+# subjects = {
+#     "Python",
+#     "Java",
+#     "C++",
+#     "Python",
+#     "Java",
+#     "C",
+#     "JavaScript"
+# }
 
-print(len(subjects))
+# print(len(subjects))
 
 
 
-# Practice Question - Store 9 and 9.0 Separately
+# # Practice Question - Store 9 and 9.0 Separately
 
-values = {
-    ("int", 9),
-    ("float", 9.0)
-}
+# values = {
+#     ("int", 9),
+#     ("float", 9.0)
+# }
 
-print(values)
+# print(values)
